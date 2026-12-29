@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#f5eee0">
+<link rel="icon" href="data:,"><title>黄白的 2026  · 年度人生特刊</title>
+<link rel="stylesheet" href="paper.css">
+</head><body>
+<header>
+<a href="../index.html" class="brand" aria-label="返回六款年报"><span>✳</span> 黄白 <i>·</i> 2026 ISSUE</a>
+<nav aria-label="杂志目录"><button aria-current="page">01<span> 封面</span></button><button>02<span> 数据折页</span></button><button>03<span> 四季影集</span></button></nav>
+<button id="sound" aria-pressed="true" aria-label="静音"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9h4l5-5v16l-5-5H3z"/><path class="on" d="M15 8q4 4 0 8m3-11q7 7 0 14"/><path class="off" d="m16 9 6 6m0-6-6 6"/></svg><span>纸声</span></button>
+</header>
+<main>
+<section class="page cover" aria-label="特刊封面">
+<div class="mast"><div class="cutout"><div class="year"><em>20</em>26</div><h1>年度人生特刊</h1></div><b class="tape"></b><div class="volume">PERSONAL ANNUAL ARCHIVE · VOL. 01</div></div>
+<div class="collage"><div class="letter"></div><div class="polaroid phone"><img alt="夕阳照在蓝色转盘电话上"><i class="clip"></i></div>
+<button class="ticket" id="tear" aria-label="撕票检票，翻开数据折页"><span class="orange"><span class="ticketmain"><strong><span id="ticketNum"></span> 条消息</strong><small><span id="dates"></span> <b>黄白 · 本人发出</b></small></span><span class="end"><i></i></span></span><span class="slip"></span></button>
+</div>
+<div class="identity">
+<svg viewBox="0 0 90 84" fill="none" stroke="currentColor" stroke-width="2.3" aria-hidden="true"><path d="M34 81V69L24 70Q17 69 18 60L19 52L10 50L19 35C18 12 39 5 51 7C80 8 86 40 68 56Q62 63 68 81"/><path d="M29 29c9-9 28-10 26 2s-20 9-11-2c6-7 17 1 19 9M56 44l8-6 3 9"/><path d="M28 40h4M38 48q-2 9-10 7M4 16l5 3m0-14 6 7m57-4 4-6m2 14 8-3"/></svg>
+<div><small id="role">黄白的微信年报</small><strong id="persona"></strong></div>
+<button class="postal" aria-label="敲一下邮戳"><span>2026<br>★<br><small>黄白藏</small></span><svg viewBox="0 0 90 55"><path id="wave" d="M0 9C14-7 27 25 45 9S72 25 90 9" fill="none" stroke="currentColor" stroke-width="4"/><use href="#wave" y="18"/><use href="#wave" y="36"/></svg></button>
+</div>
+<button id="start" class="cta">撕票，翻开我的 2026 <span>→</span></button>
+</section>
+<section class="page data" aria-label="数据折页" hidden>
+<div class="notes">
+<div class="note"><b class="tape"></b><b class="tape red"></b><h2>我常说的三个词</h2><div class="words"></div><p class="hint">点一下胶带，揭开我的口头禅。</p></div>
+<div class="rank"><h2>私聊前三名 <small>／ 双方消息合计</small></h2><div class="rows"></div><button id="gate">✂ 撕下票根，看看前三名</button></div>
+</div>
+<div class="spread"><div class="panel"><h2>笑声与正向词</h2><div class="metrics"></div><div id="graph"></div><output id="readout"></output><small class="scope">含笑声或正向词的本人文本占比，仅反映用词。</small></div>
+<button id="pull"><span>从这儿拉开数据折页　→</span><i></i><i></i><i></i></button></div>
+<button class="cta" id="next">翻到四季影集 <span>→</span></button>
+</section>
+<section class="page album" aria-label="四季影集" hidden>
+<div class="tabs"></div><div class="book"><div class="rings"></div><div class="snaps"></div></div>
+<div class="albumEnd"><span>点照片，读背面的故事</span><button id="stamp" class="cta">✳　盖章，揭晓年度彩蛋</button></div></section>
+</main>
+<dialog id="viewer"><button class="close" aria-label="合上">×</button><div class="back"></div><div class="turns"><button id="prevSeason">← 上一张</button><button id="nextSeason">下一张 →</button></div></dialog>
+<dialog id="final"><button class="close" aria-label="合上">×</button><div class="prize"><small>黄白 · 2026 年度彩蛋</small><h2></h2><p></p><div class="seal">2026<br>珍藏</div></div><button class="cta" id="save">↓　一键印成中文长图</button><p id="feedback" role="status"></p><div id="printout"></div></dialog>
+<div class="toast" role="status" hidden></div>
+<script src="../shared/year.js"></script><script src="photos.js"></script><script src="press.js"></script><script src="issue.js"></script>
+</body></html>

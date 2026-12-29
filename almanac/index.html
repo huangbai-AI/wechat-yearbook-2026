@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f8eedc">
+<title>黄白的微信老黄历 · 二〇二六</title>
+<link rel="stylesheet" href="type.css">
+<link rel="stylesheet" href="print.css">
+<script src="../shared/year.js"></script>
+<script src="plates.js"></script>
+</head>
+<body>
+<svg width="0" height="0" aria-hidden="true" style="position:absolute"><defs>
+<path id="corner" d="M1 31V10Q1 1 10 1H31 M7 30V18H18V7H30 M1 12H12V1 M7 7H12V12H7Z M12 12H18V18H12Z M1 23H7 M23 1V7"/>
+<filter id="bamboo" color-interpolation-filters="sRGB"><feColorMatrix values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 -4 3.94 0"/></filter>
+<filter id="blockInk"><feTurbulence baseFrequency=".18" numOctaves="2" seed="12" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.1" xChannelSelector="R" yChannelSelector="B"/></filter>
+</defs></svg>
+<header><nav aria-label="年历目录">
+<button data-page="0">总览</button><button data-page="1">常谈</button><button data-page="3">四季</button><button data-page="4">签卡</button>
+<button id="sound" aria-label="关闭声音" title="关闭声音"><svg viewBox="0 0 24 24"><path d="M3 9H7L13 4V20L7 15H3Z"/><path class="wave" d="M16 8Q20 12 16 16M19 5Q26 12 19 19"/><path class="cross" d="M16 9L22 15M22 9L16 15"/></svg></button>
+<button id="export" aria-label="导出完整长图" title="导出完整长图"><svg viewBox="0 0 24 24"><path d="M12 2V16M6 10L12 16L18 10M3 16V21H21V16"/></svg></button>
+</nav></header>
+<main id="stage"></main>
+<footer id="foot"></footer>
+<div role="status" id="status"></div>
+<dialog><button class="close" aria-label="关闭">×</button><p>长按图片，保存到相册</p><img alt="黄白的微信老黄历长图"></dialog>
+<script src="book.js"></script>
+<script src="scroll.js"></script>
+</body></html>

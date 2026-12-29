@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#07153a">
+<title>黄白的 2026 微信冒险岛</title>
+<link rel="stylesheet" href="game.css">
+<script src="../shared/year.js"></script>
+<script src="art.js"></script>
+</head>
+<body>
+<svg aria-hidden="true" class="defs" xmlns="http://www.w3.org/2000/svg">
+<defs>
+ <linearGradient id="gold" x2="0" y2="1"><stop stop-color="#fff7b5"/><stop offset=".38" stop-color="#faba49"/><stop offset=".62" stop-color="#9b4d19"/><stop offset=".83" stop-color="#ffce5a"/><stop offset="1" stop-color="#ffef9d"/></linearGradient>
+ <symbol id="star" viewBox="0 0 40 40"><path fill="#c26e21" stroke="#361829" d="M20 0l5 14 14 6-14 5-5 15-5-15-14-5 14-6Z"/><path fill="#fff29c" d="m20 4 3 13 12 3-13 2-2 14-3-14-12-2 12-3Z"/></symbol>
+ <symbol id="wing" viewBox="0 0 60 30"><path stroke="#5a2f16" stroke-width="5" fill="none" d="M60 21H44L31 8l-8 8 9 8 14-14h14M0 21H24M9 16l5 5-5 5-5-5Z"/><path stroke="url(#gold)" stroke-width="3" fill="none" d="M60 21H44L31 8l-8 8 9 8 14-14h14M0 21H24M9 16l5 5-5 5-5-5Z"/></symbol>
+ <symbol id="audio" viewBox="0 0 24 24"><path fill="currentColor" d="M2 9h5l6-5v16l-6-5H2Z"/><path class="waves" d="M16 8q4 4 0 8M19 5q7 7 0 14" stroke="currentColor" stroke-width="2" fill="none"/></symbol>
+</defs></svg>
+<main id="map">
+ <div id="terrain">
+  <canvas id="weather" aria-hidden="true"></canvas>
+  <nav id="stops" aria-label="四季足迹"></nav>
+  <div id="walker" aria-hidden="true"><canvas width="24" height="26"></canvas></div>
+ </div>
+ <div class="identity">
+  <span class="face"></span>
+  <div class="status"><div>黄白 <b>LV.2026</b></div><div class="hp">满级</div></div>
+ </div>
+ <h1 class="sign title">2026 微信冒险岛</h1>
+ <div class="tools">
+  <button class="sign icon" id="sound" aria-label="关闭音效" aria-pressed="true"><svg><use href="#audio"/></svg></button>
+  <button class="sign icon" id="help" aria-label="玩法说明">?</button>
+ </div>
+ <div class="dock">
+  <button id="trophy" class="sign" data-action="wall"><span class="item i2"></span>成就墙 <b id="progress">0/4</b></button>
+  <div id="guide" aria-live="polite">点亮四季，收集你的年度用词</div>
+  <button class="sign primary" data-action="report">查看年度战报 <span>▶</span></button>
+ </div>
+</main>
+<dialog id="screen" aria-labelledby="heading">
+ <div class="stage">
+  <button class="sign back" data-action="back">‹ 回到地图</button>
+  <div id="scene"></div>
+ </div>
+</dialog>
+<div role="status" id="notice"></div>
+<script src="game.js"></script>
+<script src="poster.js"></script>
+</body></html>

@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0c0b09">
+<title>第 362 夜 · 2026 微信年报</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="night.css">
+</head>
+<body>
+<svg aria-hidden="true" width="0" height="0" style="position:absolute"><defs>
+<symbol id="audio" viewBox="0 0 24 24"><path d="M3 10v4h4l5 4V6l-5 4zM16 8q4 4 0 8m3-11q7 7 0 14"/></symbol>
+<symbol id="quiet" viewBox="0 0 24 24"><path d="M3 10v4h4l5 4V6l-5 4zM16 9l6 6m0-6-6 6"/></symbol>
+<symbol id="light" viewBox="0 0 24 24"><path d="M9 17c0-4-4-4-4-9a7 7 0 0 1 14 0c0 5-4 5-4 9zm1 4h4M12 17v-6l-2-2m2 2 2-2"/></symbol>
+<symbol id="book" viewBox="0 0 24 24"><path d="M5 20V5q0-2 2-2h12v18H7q-4-1 0-4h12M9 3v14M12 8h4"/></symbol>
+<symbol id="motion" viewBox="0 0 24 24"><path d="M2 8h13a3 3 0 1 0-3-3M5 12h15a2 2 0 1 0-2-2M2 16h12a3 3 0 1 1-3 3"/></symbol>
+<symbol id="back" viewBox="0 0 24 24"><path d="M21 12H3m7-7-7 7 7 7"/></symbol>
+</defs></svg>
+<main>
+<div id="view">
+ <div id="room">
+  <div id="rain"></div><div id="warm"></div><div id="red"></div><div id="glow"></div>
+  <div id="spots"></div>
+ </div>
+</div>
+<div id="shade"></div>
+<header><small>2026　/　微信年报</small><h1>第 <i>362</i> 夜</h1><span>雨夜照相馆</span></header>
+<footer>
+ <div id="marks" aria-label="冲洗进度"></div>
+ <p id="line" aria-live="polite"></p>
+ <button id="action"></button>
+</footer>
+</main>
+<section id="detail" hidden aria-label="物件特写"></section>
+<nav aria-label="暗室工具">
+ <button id="backBtn" hidden><svg><use href="#back"/></svg>暗室</button>
+ <button id="sound" aria-label="静音"><svg><use href="#audio"/></svg></button>
+ <button id="less" aria-label="减少动效"><svg><use href="#motion"/></svg></button>
+ <button id="log"><svg><use href="#book"/></svg>手记</button>
+ <button id="help"><svg><use href="#light"/></svg>提示</button>
+</nav>
+<dialog id="sheet"></dialog>
+<div id="toast" role="status"></div>
+<script src="data.js"></script>
+<script src="assets/dawn.js"></script>
+<script src="night.js"></script>
+</body></html>
